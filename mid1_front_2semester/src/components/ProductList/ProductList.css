@@ -1,0 +1,17 @@
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 15px 0;
+}
+
+.product-list__empty {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.product-list__empty-text {
+  font-size: 22px;
+  color: #8b5cf6;
+}
+

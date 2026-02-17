@@ -1,0 +1,68 @@
+.products-page {
+  min-height: 100vh;
+  background: #e0e7ff;
+  padding: 30px 15px;
+}
+
+.products-page__container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.products-page__title {
+  font-size: 36px;
+  font-weight: bold;
+  color: #4c1d95;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.products-page__search {
+  max-width: 450px;
+  margin: 0 auto 30px;
+  position: relative;
+}
+
+.products-page__search-input {
+  width: 100%;
+  padding: 12px 45px 12px 15px;
+  font-size: 15px;
+  border: 2px solid #8b5cf6;
+  border-radius: 20px;
+  outline: none;
+}
+
+.products-page__search-input:focus {
+  border-color: #6d28d9;
+}
+
+.products-page__search-icon {
+  position: absolute;
+  right: 15px;
+  top: 12px;
+  font-size: 18px;
+}
+
+.products-page__loading {
+  text-align: center;
+  padding: 60px 20px;
+  color: #8b5cf6;
+  font-size: 18px;
+}
+
+.products-page__spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #ddd6fe;
+  border-top-color: #8b5cf6;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 15px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
